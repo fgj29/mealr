@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-15T16:04:00Z",
-  "weekStart": "2026-11-16",
+  "generatedAt": "2026-11-22T16:03:00Z",
+  "weekStart": "2026-11-23",
   "recipes": [
     {
       "id": "web-mon",
@@ -31,7 +31,7 @@
       ],
       "sources": [
         { "kind": "web", "label": "Budget Bytes Turkey Taco Skillet", "url": "https://www.budgetbytes.com/turkey-taco-skillet/" },
-        { "kind": "web", "label": "Skinnytaste Turkey Taco Skillet", "url": "https://www.skinnytaste.com/turkey-taco-skillet/" }
+        { "kind": "reddit", "label": "r/EatCheapAndHealthy skillet meals", "url": "https://www.reddit.com/r/EatCheapAndHealthy/comments/1ist4t6/make_your_own_skillet_meals/" }
       ]
     },
     {
@@ -92,7 +92,8 @@
       ],
       "sources": [
         { "kind": "web", "label": "Simply Recipes Easy Shrimp Stir Fry", "url": "https://www.simplyrecipes.com/shrimp-stir-fry-recipe-11919515" },
-        { "kind": "web", "label": "Skinnytaste Shrimp Stir Fry", "url": "https://www.skinnytaste.com/shrimp-stir-fry/" }
+        { "kind": "web", "label": "Skinnytaste Shrimp Stir Fry", "url": "https://www.skinnytaste.com/shrimp-stir-fry/" },
+        { "kind": "x", "label": "Delish sheet-pan chicken stir-fry", "url": "https://x.com/Delish/status/2092190347036065995" }
       ]
     },
     {
@@ -121,7 +122,8 @@
       ],
       "sources": [
         { "kind": "web", "label": "Budget Bytes One Pan Salmon Dinner", "url": "https://www.budgetbytes.com/one-pan-salmon-dinner/" },
-        { "kind": "web", "label": "EatingWell Lemon-Garlic Sheet-Pan Salmon", "url": "https://www.eatingwell.com/lemon-garlic-sheet-pan-salmon-with-potatoes-green-beans-8719029" }
+        { "kind": "web", "label": "EatingWell Lemon-Garlic Sheet-Pan Salmon", "url": "https://www.eatingwell.com/lemon-garlic-sheet-pan-salmon-with-potatoes-green-beans-8719029" },
+        { "kind": "reddit", "label": "r/MealPrepSunday sheet pan", "url": "https://www.reddit.com/r/MealPrepSunday/comments/1nxyu9t/bbq_sheet_pan_chicken_with_veggies_and_stir_fry/" }
       ]
     }
   ]
