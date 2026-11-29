@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-22T16:03:00Z",
-  "weekStart": "2026-11-23",
+  "generatedAt": "2026-11-29T16:10:00Z",
+  "weekStart": "2026-11-30",
   "recipes": [
     {
       "id": "web-mon",
@@ -31,37 +31,36 @@
       ],
       "sources": [
         { "kind": "web", "label": "Budget Bytes Turkey Taco Skillet", "url": "https://www.budgetbytes.com/turkey-taco-skillet/" },
-        { "kind": "reddit", "label": "r/EatCheapAndHealthy skillet meals", "url": "https://www.reddit.com/r/EatCheapAndHealthy/comments/1ist4t6/make_your_own_skillet_meals/" }
+        { "kind": "reddit", "label": "r/EatCheapAndHealthy taco turkey", "url": "https://www.reddit.com/r/EatCheapAndHealthy/comments/1n6760x/taco_turkey_meat/" }
       ]
     },
     {
       "id": "web-tue",
-      "title": "Garlic Parmesan chicken bites",
+      "title": "Sheet pan garlic Parmesan chicken",
       "cuisine": "Italian",
       "protein": "chicken",
-      "minutes": 20,
+      "minutes": 25,
       "calories": 510,
       "servings": 2,
-      "summary": "Bite-size chicken thighs seared in butter with garlic and tossed in Parmesan. Serve with whole-wheat pasta and steamed broccoli.",
+      "summary": "Boneless chicken thighs roasted with baby potatoes, broccoli, garlic, and Parmesan. Simple one-pan Italian-leaning dinner.",
       "ingredients": [
         { "section": "Meat & Seafood", "name": "\u00be lb boneless chicken thighs" },
-        { "section": "Produce", "name": "3 garlic cloves" },
+        { "section": "Produce", "name": "1 lb baby potatoes" },
         { "section": "Produce", "name": "1 head broccoli" },
+        { "section": "Produce", "name": "3 garlic cloves" },
+        { "section": "Produce", "name": "1 lemon" },
         { "section": "Produce", "name": "fresh parsley" },
         { "section": "Dairy", "name": "Parmesan wedge" },
-        { "section": "Dairy", "name": "butter" },
-        { "section": "Grocery aisles", "name": "whole-wheat pasta, 6 oz" },
         { "section": "Grocery aisles", "name": "olive oil" }
       ],
       "steps": [
-        "Cut the chicken into 1-inch pieces and season with salt and pepper. Start the pasta in salted water. Cut broccoli into florets.",
-        "Melt 1 tbsp butter in a large skillet over medium-high. Sear the chicken in batches until golden and cooked through, about 4 minutes per side. Remove to a plate.",
-        "Add remaining butter and minced garlic to the skillet. Cook 30 seconds until fragrant. Return chicken, toss, then remove from heat and stir in grated Parmesan.",
-        "Steam or microwave the broccoli 3-4 minutes until tender-crisp. Drain pasta and toss with a little oil. Plate chicken over pasta with broccoli and parsley."
+        "Heat oven to 425\u00b0F. Halve the baby potatoes. Cut broccoli into florets. Toss potatoes and broccoli with oil, salt, pepper, and minced garlic on a sheet pan.",
+        "Place chicken on the pan, season with salt and pepper, and drizzle with a little oil. Sprinkle grated Parmesan over the chicken.",
+        "Roast 20-22 minutes until chicken reaches 165\u00b0F and potatoes are tender. Squeeze lemon over everything and scatter parsley."
       ],
       "sources": [
-        { "kind": "web", "label": "The Kitchn Garlic Parmesan Chicken Bites", "url": "https://www.thekitchn.com/garlic-parmesan-chicken-bites-recipe-23650735" },
-        { "kind": "web", "label": "The Kitchn one-pan 20-minute dinners", "url": "https://www.thekitchn.com/one-pan-dinners-ready-in-20-minutes-or-less-23780151" }
+        { "kind": "web", "label": "Sheet Pan Garlic Parmesan Chicken variations", "url": "https://thestayathomechef.com/sheet-pan-garlic-parmesan-chicken/" },
+        { "kind": "web", "label": "Budget Bytes sheet pan dinners", "url": "https://www.budgetbytes.com/sheet-pan-dinners/" }
       ]
     },
     {
@@ -93,7 +92,7 @@
       "sources": [
         { "kind": "web", "label": "Simply Recipes Easy Shrimp Stir Fry", "url": "https://www.simplyrecipes.com/shrimp-stir-fry-recipe-11919515" },
         { "kind": "web", "label": "Skinnytaste Shrimp Stir Fry", "url": "https://www.skinnytaste.com/shrimp-stir-fry/" },
-        { "kind": "x", "label": "Delish sheet-pan chicken stir-fry", "url": "https://x.com/Delish/status/2092190347036065995" }
+        { "kind": "x", "label": "weeknight shrimp stir fry", "url": "https://x.com/RomelloDuke/status/2127070515395276999" }
       ]
     },
     {
@@ -123,7 +122,7 @@
       "sources": [
         { "kind": "web", "label": "Budget Bytes One Pan Salmon Dinner", "url": "https://www.budgetbytes.com/one-pan-salmon-dinner/" },
         { "kind": "web", "label": "EatingWell Lemon-Garlic Sheet-Pan Salmon", "url": "https://www.eatingwell.com/lemon-garlic-sheet-pan-salmon-with-potatoes-green-beans-8719029" },
-        { "kind": "reddit", "label": "r/MealPrepSunday sheet pan", "url": "https://www.reddit.com/r/MealPrepSunday/comments/1nxyu9t/bbq_sheet_pan_chicken_with_veggies_and_stir_fry/" }
+        { "kind": "reddit", "label": "r/Healthy_Recipes sheet pan", "url": "https://www.reddit.com/r/Healthy_Recipes/comments/1p0c0eo/healthy_sheet_pan_chicken_fajita_bowls/" }
       ]
     }
   ]
