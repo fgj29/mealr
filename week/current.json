@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T16:10:00Z",
-  "weekStart": "2026-11-30",
+  "generatedAt": "2026-12-06T16:02:00Z",
+  "weekStart": "2026-12-07",
   "recipes": [
     {
       "id": "web-mon",
@@ -8,59 +8,58 @@
       "cuisine": "Mexican",
       "protein": "turkey",
       "minutes": 20,
-      "calories": 480,
+      "calories": 490,
       "servings": 2,
-      "summary": "93% ground turkey browned with onion, bell pepper, black beans, and salsa. Serve with corn tortillas, avocado, and lime.",
+      "summary": "93% ground turkey browned with onion, black beans, corn, and salsa. Serve with corn tortillas, avocado, and lime.",
       "ingredients": [
         { "section": "Meat & Seafood", "name": "1 lb 93% all-natural ground turkey" },
         { "section": "Produce", "name": "1 yellow onion" },
-        { "section": "Produce", "name": "1 bell pepper" },
         { "section": "Produce", "name": "1 avocado" },
         { "section": "Produce", "name": "1 lime" },
         { "section": "Produce", "name": "fresh cilantro" },
         { "section": "Grocery aisles", "name": "Sprouts black beans, 15 oz can" },
-        { "section": "Grocery aisles", "name": "salsa, 12 oz jar" },
-        { "section": "Grocery aisles", "name": "chili powder and cumin" },
+        { "section": "Grocery aisles", "name": "salsa or diced tomatoes with green chiles, 10-12 oz" },
+        { "section": "Frozen", "name": "1 cup frozen corn" },
+        { "section": "Grocery aisles", "name": "chili powder, cumin, smoked paprika" },
         { "section": "Grocery aisles", "name": "8 corn tortillas" }
       ],
       "steps": [
-        "Dice the onion and bell pepper. Drain and rinse the beans. Warm the tortillas in a dry skillet at the end.",
-        "Heat a large skillet over medium-high with a little oil. Add the turkey, onion, and pepper. Break up the turkey and cook 8-10 minutes until browned and cooked through.",
-        "Stir in chili powder, cumin, salt, the beans, and salsa. Simmer 3-4 minutes until hot and slightly thickened.",
+        "Dice the onion. Drain and rinse the beans. Warm the tortillas in a dry skillet at the end.",
+        "Heat a little oil in a large skillet over medium. Add the turkey and onion, break up the meat, and cook 8-10 minutes until browned and cooked through.",
+        "Stir in the spices, salt, beans, salsa or tomatoes, and frozen corn. Simmer 3-4 minutes until hot and slightly thickened.",
         "Serve in tortillas topped with sliced avocado, cilantro, and a squeeze of lime."
       ],
       "sources": [
         { "kind": "web", "label": "Budget Bytes Turkey Taco Skillet", "url": "https://www.budgetbytes.com/turkey-taco-skillet/" },
-        { "kind": "reddit", "label": "r/EatCheapAndHealthy taco turkey", "url": "https://www.reddit.com/r/EatCheapAndHealthy/comments/1n6760x/taco_turkey_meat/" }
+        { "kind": "reddit", "label": "r/RateMyPlate 30-min one pan taco skillet", "url": "https://www.reddit.com/r/RateMyPlate/comments/1pthxtx/30minute_one_pan_taco_skillet/" }
       ]
     },
     {
       "id": "web-tue",
-      "title": "Sheet pan garlic Parmesan chicken",
+      "title": "Sheet pan lemon garlic chicken with potatoes and broccoli",
       "cuisine": "Italian",
       "protein": "chicken",
       "minutes": 25,
-      "calories": 510,
+      "calories": 520,
       "servings": 2,
-      "summary": "Boneless chicken thighs roasted with baby potatoes, broccoli, garlic, and Parmesan. Simple one-pan Italian-leaning dinner.",
+      "summary": "Boneless chicken thighs roasted with baby potatoes, broccoli, garlic, and lemon. One-pan Italian-leaning dinner.",
       "ingredients": [
         { "section": "Meat & Seafood", "name": "\u00be lb boneless chicken thighs" },
         { "section": "Produce", "name": "1 lb baby potatoes" },
         { "section": "Produce", "name": "1 head broccoli" },
         { "section": "Produce", "name": "3 garlic cloves" },
         { "section": "Produce", "name": "1 lemon" },
-        { "section": "Produce", "name": "fresh parsley" },
-        { "section": "Dairy", "name": "Parmesan wedge" },
-        { "section": "Grocery aisles", "name": "olive oil" }
+        { "section": "Grocery aisles", "name": "olive oil" },
+        { "section": "Grocery aisles", "name": "garlic powder or fresh garlic" }
       ],
       "steps": [
-        "Heat oven to 425\u00b0F. Halve the baby potatoes. Cut broccoli into florets. Toss potatoes and broccoli with oil, salt, pepper, and minced garlic on a sheet pan.",
-        "Place chicken on the pan, season with salt and pepper, and drizzle with a little oil. Sprinkle grated Parmesan over the chicken.",
-        "Roast 20-22 minutes until chicken reaches 165\u00b0F and potatoes are tender. Squeeze lemon over everything and scatter parsley."
+        "Heat oven to 425\u00b0F. Halve the baby potatoes. Cut broccoli into florets. Toss potatoes with oil, salt, pepper, and minced garlic on a sheet pan.",
+        "Add chicken to the pan, season with salt and pepper, and drizzle with a little oil. Scatter broccoli around.",
+        "Roast 20-22 minutes until chicken reaches 165\u00b0F and potatoes are tender. Squeeze lemon over everything."
       ],
       "sources": [
-        { "kind": "web", "label": "Sheet Pan Garlic Parmesan Chicken variations", "url": "https://thestayathomechef.com/sheet-pan-garlic-parmesan-chicken/" },
-        { "kind": "web", "label": "Budget Bytes sheet pan dinners", "url": "https://www.budgetbytes.com/sheet-pan-dinners/" }
+        { "kind": "web", "label": "Simply Recipes Sheet Pan Chicken with Potatoes and Broccoli", "url": "https://www.simplyrecipes.com/recipes/sheet_pan_chicken_with_potatoes_and_broccoli/" },
+        { "kind": "web", "label": "Simply Recipes 7 Sheet Pan Chicken Dinners 2025", "url": "https://www.simplyrecipes.com/sheet-pan-chicken-dinner-recipes-20-minute-prep-11869097" }
       ]
     },
     {
@@ -69,7 +68,7 @@
       "cuisine": "Asian",
       "protein": "shrimp",
       "minutes": 18,
-      "calories": 460,
+      "calories": 450,
       "servings": 2,
       "summary": "Her plate: EZ-peel shrimp stir-fried with broccoli, bell pepper, soy, and ginger over jasmine rice. App swaps chicken onto his plate with the same sides.",
       "ingredients": [
@@ -90,9 +89,8 @@
         "Splash with soy sauce, toss everything together, and scatter the sliced green onions. Serve over rice."
       ],
       "sources": [
-        { "kind": "web", "label": "Simply Recipes Easy Shrimp Stir Fry", "url": "https://www.simplyrecipes.com/shrimp-stir-fry-recipe-11919515" },
-        { "kind": "web", "label": "Skinnytaste Shrimp Stir Fry", "url": "https://www.skinnytaste.com/shrimp-stir-fry/" },
-        { "kind": "x", "label": "weeknight shrimp stir fry", "url": "https://x.com/RomelloDuke/status/2127070515395276999" }
+        { "kind": "web", "label": "Simply Recipes Easy Shrimp Stir Fry 2026", "url": "https://www.simplyrecipes.com/shrimp-stir-fry-recipe-11919515" },
+        { "kind": "web", "label": "Skinnytaste style shrimp stir fry", "url": "https://www.skinnytaste.com/shrimp-stir-fry/" }
       ]
     },
     {
@@ -101,7 +99,7 @@
       "cuisine": "American",
       "protein": "salmon",
       "minutes": 28,
-      "calories": 520,
+      "calories": 510,
       "servings": 2,
       "summary": "Her plate: Atlantic salmon roasted with baby potatoes, green beans, garlic, and lemon. App swaps chicken onto his plate with the same sides.",
       "ingredients": [
@@ -121,8 +119,7 @@
       ],
       "sources": [
         { "kind": "web", "label": "Budget Bytes One Pan Salmon Dinner", "url": "https://www.budgetbytes.com/one-pan-salmon-dinner/" },
-        { "kind": "web", "label": "EatingWell Lemon-Garlic Sheet-Pan Salmon", "url": "https://www.eatingwell.com/lemon-garlic-sheet-pan-salmon-with-potatoes-green-beans-8719029" },
-        { "kind": "reddit", "label": "r/Healthy_Recipes sheet pan", "url": "https://www.reddit.com/r/Healthy_Recipes/comments/1p0c0eo/healthy_sheet_pan_chicken_fajita_bowls/" }
+        { "kind": "web", "label": "EatingWell style lemon garlic sheet pan salmon", "url": "https://www.eatingwell.com/lemon-garlic-sheet-pan-salmon-with-potatoes-green-beans-8719029" }
       ]
     }
   ]
